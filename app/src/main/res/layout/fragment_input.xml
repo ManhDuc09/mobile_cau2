@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <EditText
+        android:id="@+id/etPhone"
+        android:hint="Customer's phone"
+        android:inputType="phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#fff"
+        android:textColorHint="#888"
+        android:background="#222"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etCurrentPoint"
+        android:hint="Current point"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#fff"
+        android:textColorHint="#888"
+        android:background="#222"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etNewPoint"
+        android:hint="Input new point"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#fff"
+        android:textColorHint="#888"
+        android:background="#222"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/edtNote"
+        android:hint="Note"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#222"
+        android:textColor="#fff"
+        android:textColorHint="#888"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:text="SAVE"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D4B2E6"
+        android:textColor="#000"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnSaveNext"
+        android:text="SAVE &amp; NEXT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D4B2E6"
+        android:textColor="#000"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
